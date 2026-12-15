@@ -1,0 +1,51 @@
+package com.tp.activitylifecycle;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.util.Log;
+
+
+public class MainActivity extends Activity {
+
+    String Logcate="MYLOG";
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        setContentView(R.layout.activity_main);
+
+    }
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.e(Logcate,"OnStart() Method");
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        Log.e(Logcate,"OnResume() Method");
+    }
+    @Override
+    protected void onPause() {
+        super.onPause();
+        Log.e(Logcate,"OnPause() Method");
+    }
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Log.e(Logcate,"OnStop() Method");
+    }
+
+    @Override
+    protected void onRestart() {
+        super.onRestart();
+        Log.e(Logcate,"OnRestart() Method");
+    }
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.e(Logcate,"OnDestroy() Method");
+    }
+}
